@@ -178,6 +178,6 @@ if st.button("✨ Summarise this period with AI"):
         st.markdown("**Insights**\n" + "\n".join(f"- {i}" for i in out["insights"]))
         st.markdown("**Suggested actions**\n" + "\n".join(f"- {a}" for a in out["actions"]))
     except Exception:  # noqa: BLE001
-        st.info("Start Ollama with the gemma3:4b model to enable AI summaries.")
+        st.info("The AI summary runs on a local model (Ollama + gemma3:4b), so it is switched off in the online demo. See the README screenshot for an example.")
 
 st.download_button("⬇ Download filtered orders (CSV)", cur.to_csv(index=False).encode(), "orders-filtered.csv", "text/csv")
