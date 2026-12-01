@@ -1,5 +1,7 @@
 # Sales Dashboard for an Online Store (Streamlit + AI summary)
 
+**▶ Live demo:** [shaikhsaab-sales-dashboard.streamlit.app](https://shaikhsaab-sales-dashboard.streamlit.app). Runs in your browser with demo data, no install needed.
+
 An interactive dashboard that turns an orders CSV into **live KPIs, charts and an AI-written summary**: revenue, orders, average order value, return rate and COD share, each compared with the previous period, with filters for date, city, sales channel and category.
 
 ![Sales dashboard with KPI cards, weekly revenue, category, city, channel and return-rate charts](docs/dashboard.png)
